@@ -1,0 +1,41 @@
+name: Bug report
+description: Something in the bot does not work as it should
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Bot version
+      description: Shown in /status and at the top of the console when the bot starts.
+      placeholder: v1.0.0
+    validations:
+      required: true
+  - type: input
+    id: host
+    attributes:
+      label: Host
+      description: Where the bot runs, for example a Pterodactyl panel, a Linux server or Windows.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what the bot did instead.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Console or log lines
+      description: Paste the lines around the error. Remove your bot token and any API key first.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I run the latest version from the Releases page.
+          required: true
+        - label: I removed my bot token and API keys from everything above.
+          required: true

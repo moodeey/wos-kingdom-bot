@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Setup guide
+    url: https://github.com/moodeey/wos-kingdom-bot/releases/latest
+    about: The full setup guide is inside the release zip as WOS-Kingdom-Bot-Setup-Guide.pdf.
